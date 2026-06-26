@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1">
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link rel="stylesheet"
+    href="style.css">
+    <link rel="stylesheet" href="bootstrap.css">
+</head>
+<body>
+  <div class="container mt-4">
+    <style>
+        body{
+            background-color: lightcoral;
+        }
+    </style>
+    <h2>Registration Form</h2>
+    <!-- form fields go here -->
+     <div class="form-group"></div>
+ 
+<!-- Bootstrap 5 way (used here) -->
+<div class="mb-3">
+  <label class="form-label">Name</label>
+  <input type="text"
+         class="form-control">
+         <div class="mb-3">
+  <label class="form-label">Password</label>
+  <input type="password"
+         class="form-control">
+  <small class="form-text text-muted">
+  </small>
+  <div class="mb-3">
+  <label class="form-label">Country</label>
+  <select class="form-select">
+    <option>India</option>
+    <option>Pakistan</option>
+    <option>Bangladesh</option>
+    <option>Nepal</option>
+  </select>
+
+  <div class="mb-3">
+  <label class="form-label">Message</label>
+  <textarea class="form-control"
+            rows="3"></textarea>
+</div>
+
+<div class="mb-3">
+  <label class="form-label">Email</label>
+  <input type="text" readonly
+    
+         class="form-control-plaintext">
+         <div class="mb-3">
+  <label class="form-label">
+    Upload file
+  </label>
+  <input type="file"
+         class="form-control">
+</div>
+<div class="mb-3">
+  <label class="form-label">Amount</label>
+  <input type="range"
+         class="form-range"
+         min="0" max="100">
+</div>
+<label class="form-label">Hobbies</label>
+ 
+<div class="form-check">
+  <input type="checkbox"
+         class="form-check-input"
+         id="musicCheck">
+  <label class="form-check-label"
+         for="musicCheck">Music</label></div>
+
+         <div class="form-check">
+
+         <input type="checkbox"
+         class="form-check-input"
+         id="sports">
+         <label class="form-check-label"
+         for="sports">sports</label></div>
+</div>
+<div class="input-group">
+  <span class="input-group-text">@</span>
+  <input class="form-control"
+         placeholder="username">
+</div>
+ 
+<div class="input-group">
+  <span class="input-group-text">Rs</span>
+  <input class="form-control"
+         placeholder="Amount">
+</div>
+<div class="form-check form-switch">
+  <input type="checkbox" role="switch"
+         class="form-check-input"
+         id="notif">
+  <label class="form-check-label"
+         for="notif">Email alerts</label>
+</div>
+<label class="form-label">Gender</label>
+<div class="form-check">
+  <input type="radio" name="gender"
+         class="form-check-input" id="m">
+  <label class="form-check-label"
+         for="m">Male</label>
+</div>
+<div class="form-check">
+  <input type="radio" name="gender"
+         class="form-check-input" id="f">
+  <label class="form-check-label"
+         for="f">Female</label>
+</div>
+</div>
+  <button class="btn btn-primary">
+    Submit
+  </button>
+</form>
+
+</div>
+</div>
+</div>
+</div>
+  </div>
+</body>
+</html>
